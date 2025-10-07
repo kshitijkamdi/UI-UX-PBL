@@ -1,46 +1,27 @@
-//import { Collection } from 'mongoose'
-import React from 'react'
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './components/Navbar'
-import Home from './pages/Home'
-import Orders from './pages/Orders' 
-import Collection from './pages/Collection'
-import Contact from './pages/Contact'
-import Cart from './pages/Cart'
-import Login from './pages/Login'
-import PlaceOrder from './pages/PlaceOrder'
-import About from './pages/About'
-import Product from './pages/Product'
-import Footer from './components/Footer'
-import SearchBar from './components/SearchBar'
-import { ToastContainer, toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
-
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import Home from "./components/homepage.jsx";
+import Hardika1Portfolio from "./components/hardika1.jsx";
+import Ekansh1Portfolio from "./components/ekansh1.jsx";
+import AashrayPortfolio from "./components/aashray.jsx";
+import Kshitij1Portfolio from "./components/kshitij1.jsx";
 
 const App = () => {
   return (
-    
-    
-      <div className="px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]">
-        <ToastContainer/>
-      <Navbar/> 
-      <SearchBar/>
-        <Routes>
+    <div>
+      <ToastContainer />
+
+      <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/orders" element={<Orders />} />
-        <Route path="/products/:productid" element={<Product/>} />
-        <Route path='/collection' element={<Collection />} />
-        <Route path='/contact' element={<Contact />} />
-        <Route path='/cart' element={<Cart />} />
-        <Route path='/login' element={<Login />} />
-        <Route path='/place-order' element={<PlaceOrder />} />
-        <Route path='/about' element={<About />} />
-        </Routes>
-
-        <Footer/>
+        <Route path="/portfolio/1" element={<Hardika1Portfolio />} />
+        <Route path="/portfolio/2" element={<Kshitij1Portfolio />} />
+        <Route path="/portfolio/3" element={<Ekansh1Portfolio />} />
+        <Route path="/portfolio/4" element={<AashrayPortfolio />} />
+      </Routes>
     </div>
-    
-  )
-}
+  );
+};
 
-export default App
+export default App;
